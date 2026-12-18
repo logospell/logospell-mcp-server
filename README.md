@@ -245,32 +245,32 @@ A set of composed illustrations in one style, such as scenes, hero images, banne
 
 ### `generate_concept_set` · 1 credit
 
-A set of different concepts from one brief, each its own idea in its own style, for exploring before choosing: logo ideas for a business, mascot concepts, app icon directions. You write the brief (`brief`: what the concepts are for, with a name, must-haves, things to avoid and a mood; a name in it is lettered into the concepts), and either list the concepts (`concepts`, up to 16, each its own idea in a named style) or leave them out, and the model invents 16 from the brief, each file and caption numbered and named from what it shows. The background (a color or transparent), size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. A concept set has no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free), and one chosen concept shown many ways with [`generate_logo_variations`](#generate_logo_variations--1-credit).
+A set of different logo concepts for one business, each its own idea in its own style, for exploring before choosing. You say what the business does (`business`, the only one of the four that is required), and can add what every design should follow (`designNotes`: a mood, must-haves, things to avoid; for mascots or app icons rather than logos, say so here) and the words that appear in every concept, spelled exactly as given (`textToInclude`: a name or a tagline, up to 80 characters, each piece on its own line; left out, concepts have no text unless the design notes or a listed concept ask for it). Then either list the concepts (`concepts`, up to 16, each its own idea in a named style) or leave them out, and the model invents 16, each file and caption numbered and named from what it shows. Give each parameter only what it asks for: a name or tagline goes in `textToInclude`, and how the designs should look goes in `designNotes`, not in `business`. A parameter holding only what belongs in another is refused before anything is generated or charged. The background (a color or transparent), size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. A concept set has no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free), and one chosen concept shown many ways with [`generate_logo_variations`](#generate_logo_variations--1-credit).
 
 <table>
   <tr>
     <th colspan="4" align="left">Your agent asks for</th>
   </tr>
   <tr>
-    <td colspan="4"><samp><b>brief</b></samp><br>Logo ideas for Cactus Corner, a succulent shop. Lifelike plants with real texture and form: saguaro, barrel cactus, echeveria, aloe. Avoid cartoons, faces and novelty props. Earthy, grounded, refined.<br><br><samp><b>concepts</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>#ffffff</td>
+    <td colspan="4"><samp><b>business</b></samp><br>A family-run bicycle repair shop that also rents bikes by the day<br><br><samp><b>designNotes</b></samp><br>Friendly and handmade, nothing sporty or aggressive<br><br><samp><b>textToInclude</b></samp><br>Spoke &amp; Saddle<br><br><samp><b>concepts</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>transparent</td>
   </tr>
   <tr>
     <th colspan="4" align="left">Your agent receives</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_01_saguaro_cactus_cluster_with_rocks.png" alt="saguaro cactus cluster with rocks" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_02_circular_gold-bordered_succulent_arrangement.png" alt="circular gold-bordered succulent arrangement" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_04_cactus_and_agave_on_a_wooden_sign.png" alt="cactus and agave on a wooden sign" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_06_flowering_prickly_pear_cactus_with_dark_green_backgro.png" alt="flowering prickly pear cactus with dark green backgro" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_01_blue_bicycle_with_flower_basket_and_foliage.png" alt="blue bicycle with flower basket and foliage" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_05_bicycle_silhouette_against_sunset_stripes.png" alt="bicycle silhouette against sunset stripes" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_06_heart-shaped_bicycle_chain_with_heart.png" alt="heart-shaped bicycle chain with heart" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_10_minimalist_bicycle_sketch.png" alt="minimalist bicycle sketch" width="186"></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_07_circular_stamp_with_agave_cactus.png" alt="circular stamp with agave cactus" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_10_saguaro_cacti_silhouette_against_sunset.png" alt="saguaro cacti silhouette against sunset" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_11_round_flowering_cactus_with_circular_text.png" alt="round flowering cactus with circular text" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_14_saguaro_cactus_with_dark_green_text.png" alt="saguaro cactus with dark green text" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_12_golden_retriever_sitting_next_to_a_bicycle_wheel.png" alt="golden retriever sitting next to a bicycle wheel" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_13_steaming_mug_with_bicycle_illustration.png" alt="steaming mug with bicycle illustration" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_14_wooden_directional_signpost_with_arrows.png" alt="wooden directional signpost with arrows" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_16_bicycle_saddle_with_crossed_wrenches.png" alt="bicycle saddle with crossed wrenches" width="186"></td>
   </tr>
   <tr>
-    <td colspan="4"><sub>8 of the 16 concepts. Delivered at 514x549, the set's native size. Shown here from <code>export_set</code> at base size 128.</sub></td>
+    <td colspan="4"><sub>8 of the 16 concepts. Delivered at 526x498, the set's native size, and put on #ffffff with <code>edit_set</code> for this page. Shown here from <code>export_set</code> at base size 128.</sub></td>
   </tr>
 </table>
 
@@ -285,7 +285,7 @@ A set of one logo shown many ways, the logo recognizable in every image: restyle
     <th colspan="4" align="left">Your agent asks for</th>
   </tr>
   <tr>
-    <td colspan="4"><samp><b>logo</b></samp><br><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_04_cactus_and_agave_on_a_wooden_sign.png" alt="cactus and agave on a wooden sign" width="128"><br>the fourth concept above, filled from that set with <code>create_reference</code><br><br><samp><b>brief</b></samp><br>optional; left out here<br><br><samp><b>variations</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>#ffffff</td>
+    <td colspan="4"><samp><b>logo</b></samp><br><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_04_cactus_and_agave_on_a_wooden_sign.png" alt="cactus and agave on a wooden sign" width="128"><br>a concept from a Cactus Corner concept set, filled from that set with <code>create_reference</code><br><br><samp><b>brief</b></samp><br>optional; left out here<br><br><samp><b>variations</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>#ffffff</td>
   </tr>
   <tr>
     <th colspan="4" align="left">Your agent receives</th>
@@ -333,7 +333,7 @@ Add more scenes to a set made with `generate_illustration_set`, drawn exactly as
 
 ### `edit_set` · free
 
-Change how an existing set (an image, character, illustration or concept set, or logo variations) is delivered, without generating again. On every set but an illustration set: `width` and `height` (both, one, or neither, as on the set tools), `canvas` (with no size fixed: `uniform` for one canvas across the set, `subject` to wrap each image around its own subject), `minimumMargin`, `sizing` (relative or fill), `format`, `quality` and `maxKB` (a file size limit, webp only), and for a set drawn with its own transparency (a character set, concept set or logo variations) or a transparent image set `background` (a `#RRGGBB` color to compose over, or `"transparent"`). On an illustration set: `width` and `height` together, as one of the batch's own sizes (the size its scenes were drawn at, or an exact half, quarter and so on of it, down to 256 pixels on the shorter side), `format` and `quality`. Or `reset`, to return to the set as it was first delivered. Takes the set's `generation` id; a setting left out keeps its current value. The set is cut again from its full-resolution source and its download is replaced in place, so the same URL serves the new delivery. What the pictures show cannot be edited.
+Change how an existing set (an image, character, illustration or concept set, or logo variations) is delivered, without generating again. On every set but an illustration set: `width` and `height` (both, one, or neither, as on the set tools), `canvas` (with no size fixed: `uniform` for one canvas across the set, `subject` to wrap each image around its own subject), `minimumMargin`, `sizing` (relative or fill), `format`, `quality`, `maxKB` (a file size limit, webp only) and `background` (a `#RRGGBB` color to compose over, or `"transparent"`). On an illustration set: `width` and `height` together, as one of the batch's own sizes (the size its scenes were drawn at, or an exact half, quarter and so on of it, down to 256 pixels on the shorter side), `format` and `quality`. Or `reset`, to return to the set as it was first delivered. Takes the set's `generation` id; a setting left out keeps its current value. The set is cut again from its full-resolution source and its download is replaced in place, so the same URL serves the new delivery. What the pictures show cannot be edited.
 
 <br>
 
