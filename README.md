@@ -116,14 +116,14 @@ A set of different logo concepts for one business, each its own idea in its own 
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_01_blue_bicycle_with_flower_basket_and_foliage.png" alt="blue bicycle with flower basket and foliage" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_05_bicycle_silhouette_against_sunset_stripes.png" alt="bicycle silhouette against sunset stripes" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_06_heart-shaped_bicycle_chain_with_heart.png" alt="heart-shaped bicycle chain with heart" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_10_minimalist_bicycle_sketch.png" alt="minimalist bicycle sketch" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_12_golden_retriever_sitting_next_to_a_bicycle_wheel.png" alt="golden retriever sitting next to a bicycle wheel" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_08_bicycle_handlebars_and_front_wheel_with_banner.png" alt="bicycle handlebars and front wheel with banner" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_02_gear_with_crossed_wrenches_and_banner.png" alt="gear with crossed wrenches and banner" width="186"></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_12_golden_retriever_sitting_next_to_a_bicycle_wheel.png" alt="golden retriever sitting next to a bicycle wheel" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_13_steaming_mug_with_bicycle_illustration.png" alt="steaming mug with bicycle illustration" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_14_wooden_directional_signpost_with_arrows.png" alt="wooden directional signpost with arrows" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_06_heart-shaped_bicycle_chain_with_heart.png" alt="heart-shaped bicycle chain with heart" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_04_wooden_signpost_with_hanging_bicycle.png" alt="wooden signpost with hanging bicycle" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_05_bicycle_silhouette_against_sunset_stripes.png" alt="bicycle silhouette against sunset stripes" width="186"></td>
     <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_16_bicycle_saddle_with_crossed_wrenches.png" alt="bicycle saddle with crossed wrenches" width="186"></td>
   </tr>
   <tr>
