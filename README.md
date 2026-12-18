@@ -67,6 +67,72 @@ Gemini CLI asks for your API key when it installs the extension.
 
 ## Make a set
 
+### `generate_logo_variations` · 1 credit
+
+A set of one logo shown many ways, the logo recognizable in every image: restyled, in materials and finishes, in seasonal versions, or a mascot mark doing different things. You show the logo in 1 to 3 reference images (`logo`), add a brief if something applies to every image (`brief`: a name, initials or a tagline to letter in, must-haves, things to avoid), and either list the variations (`variations`, up to 16: a style, a material, a finish, or what the mark is doing) or leave them out, and the model invents 16 from the logo. With a list, the logo keeps its shape unless the brief or a variation says otherwise; without one, the model varies its design too, keeping the logo's pictured elements and words. The background, size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. Logo variations have no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free).
+
+<table>
+  <tr>
+    <th colspan="4" align="left">Your agent asks for</th>
+  </tr>
+  <tr>
+    <td colspan="4"><samp><b>logo</b></samp><br><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_04_cactus_and_agave_on_a_wooden_sign.png" alt="cactus and agave on a wooden sign" width="128"><br>a concept from a Cactus Corner concept set, filled from that set with <code>create_reference</code><br><br><samp><b>brief</b></samp><br>optional; left out here<br><br><samp><b>variations</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>#ffffff</td>
+  </tr>
+  <tr>
+    <th colspan="4" align="left">Your agent receives</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_04_logo_on_a_terracotta_pot.png" alt="logo on a terracotta pot" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_06_logo_on_a_heart-shaped_wooden_plaque.png" alt="logo on a heart-shaped wooden plaque" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_07_logo_on_an_arched_sunset_landscape_badge.png" alt="logo on an arched sunset landscape badge" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_08_logo_on_a_cactus-shaped_wooden_sign.png" alt="logo on a cactus-shaped wooden sign" width="186"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_09_logo_on_a_white_ceramic_mug.png" alt="logo on a white ceramic mug" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_11_logo_as_a_neon_sign.png" alt="logo as a neon sign" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_12_logo_on_a_galvanized_metal_bucket.png" alt="logo on a galvanized metal bucket" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_15_logo_on_an_ornate_hanging_metal_sign.png" alt="logo on an ornate hanging metal sign" width="186"></td>
+  </tr>
+  <tr>
+    <td colspan="4"><sub>8 of the 16 variations. Delivered at 551x545, the set's native size. Shown here from <code>export_set</code> at base size 128.</sub></td>
+  </tr>
+</table>
+
+<br>
+
+### `generate_concept_set` · 1 credit
+
+A set of different logo concepts for one business, each its own idea in its own style, for exploring before choosing. You say what the business does (`business`, the only one of the four that is required), and can add what every design should follow (`designNotes`: a mood, must-haves, things to avoid; for mascots or app icons rather than logos, say so here) and the words that appear in every concept, spelled exactly as given (`textToInclude`: a name or a tagline, up to 80 characters, each piece on its own line; left out, concepts have no text unless the design notes or a listed concept ask for it). Then either list the concepts (`concepts`, up to 16, each its own idea in a named style) or leave them out, and the model invents 16, each file and caption numbered and named from what it shows. Give each parameter only what it asks for: a name or tagline goes in `textToInclude`, and how the designs should look goes in `designNotes`, not in `business`. A parameter holding only what belongs in another is refused before anything is generated or charged. The background (a color or transparent), size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. A concept set has no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free), and one chosen concept shown many ways with [`generate_logo_variations`](#generate_logo_variations--1-credit).
+
+<table>
+  <tr>
+    <th colspan="4" align="left">Your agent asks for</th>
+  </tr>
+  <tr>
+    <td colspan="4"><samp><b>business</b></samp><br>A family-run bicycle repair shop that also rents bikes by the day<br><br><samp><b>designNotes</b></samp><br>Friendly and handmade, nothing sporty or aggressive<br><br><samp><b>textToInclude</b></samp><br>Spoke &amp; Saddle<br><br><samp><b>concepts</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>transparent</td>
+  </tr>
+  <tr>
+    <th colspan="4" align="left">Your agent receives</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_01_blue_bicycle_with_flower_basket_and_foliage.png" alt="blue bicycle with flower basket and foliage" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_05_bicycle_silhouette_against_sunset_stripes.png" alt="bicycle silhouette against sunset stripes" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_06_heart-shaped_bicycle_chain_with_heart.png" alt="heart-shaped bicycle chain with heart" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_10_minimalist_bicycle_sketch.png" alt="minimalist bicycle sketch" width="186"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_12_golden_retriever_sitting_next_to_a_bicycle_wheel.png" alt="golden retriever sitting next to a bicycle wheel" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_13_steaming_mug_with_bicycle_illustration.png" alt="steaming mug with bicycle illustration" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_14_wooden_directional_signpost_with_arrows.png" alt="wooden directional signpost with arrows" width="186"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_16_bicycle_saddle_with_crossed_wrenches.png" alt="bicycle saddle with crossed wrenches" width="186"></td>
+  </tr>
+  <tr>
+    <td colspan="4"><sub>8 of the 16 concepts. Delivered at 526x498, the set's native size, and put on #ffffff with <code>edit_set</code> for this page. Shown here from <code>export_set</code> at base size 128.</sub></td>
+  </tr>
+</table>
+
+<br>
+
 ### `generate_image_set` · 1 credit
 
 A cohesive set of separate subjects in one style, such as icons, game assets or UI elements, on one solid background color or transparent (`background: "transparent"`), so each image drops onto any backdrop. You set the style (in words, with up to 3 reference images, or both), up to 16 subjects, the background, an exact size (each side from 256 pixels up to a maximum set by the subject count: 1800 with 1, 700 with 2 to 4, 600 with 5 to 9, 512 with 10 or more) or native resolution, how each subject fills its frame, the margin, the format and quality (and, for webp, a file size limit), and each file's name. A finished set can be grown with [`extend_image_set`](#extend_image_set--1-credit), delivered again with [`edit_set`](#edit_set--free), or exported for the web, iOS, Android and Flutter with [`export_set`](#export_set--free).
@@ -238,72 +304,6 @@ A set of composed illustrations in one style, such as scenes, hero images, banne
   </tr>
   <tr>
     <td colspan="3"><sub>Delivered at 848x1264. Shown here from <code>export_set</code> at base size 394.</sub></td>
-  </tr>
-</table>
-
-<br>
-
-### `generate_concept_set` · 1 credit
-
-A set of different logo concepts for one business, each its own idea in its own style, for exploring before choosing. You say what the business does (`business`, the only one of the four that is required), and can add what every design should follow (`designNotes`: a mood, must-haves, things to avoid; for mascots or app icons rather than logos, say so here) and the words that appear in every concept, spelled exactly as given (`textToInclude`: a name or a tagline, up to 80 characters, each piece on its own line; left out, concepts have no text unless the design notes or a listed concept ask for it). Then either list the concepts (`concepts`, up to 16, each its own idea in a named style) or leave them out, and the model invents 16, each file and caption numbered and named from what it shows. Give each parameter only what it asks for: a name or tagline goes in `textToInclude`, and how the designs should look goes in `designNotes`, not in `business`. A parameter holding only what belongs in another is refused before anything is generated or charged. The background (a color or transparent), size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. A concept set has no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free), and one chosen concept shown many ways with [`generate_logo_variations`](#generate_logo_variations--1-credit).
-
-<table>
-  <tr>
-    <th colspan="4" align="left">Your agent asks for</th>
-  </tr>
-  <tr>
-    <td colspan="4"><samp><b>business</b></samp><br>A family-run bicycle repair shop that also rents bikes by the day<br><br><samp><b>designNotes</b></samp><br>Friendly and handmade, nothing sporty or aggressive<br><br><samp><b>textToInclude</b></samp><br>Spoke &amp; Saddle<br><br><samp><b>concepts</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>transparent</td>
-  </tr>
-  <tr>
-    <th colspan="4" align="left">Your agent receives</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_01_blue_bicycle_with_flower_basket_and_foliage.png" alt="blue bicycle with flower basket and foliage" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_05_bicycle_silhouette_against_sunset_stripes.png" alt="bicycle silhouette against sunset stripes" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_06_heart-shaped_bicycle_chain_with_heart.png" alt="heart-shaped bicycle chain with heart" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_10_minimalist_bicycle_sketch.png" alt="minimalist bicycle sketch" width="186"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_12_golden_retriever_sitting_next_to_a_bicycle_wheel.png" alt="golden retriever sitting next to a bicycle wheel" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_13_steaming_mug_with_bicycle_illustration.png" alt="steaming mug with bicycle illustration" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_14_wooden_directional_signpost_with_arrows.png" alt="wooden directional signpost with arrows" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/spoke-saddle-concepts/concept_16_bicycle_saddle_with_crossed_wrenches.png" alt="bicycle saddle with crossed wrenches" width="186"></td>
-  </tr>
-  <tr>
-    <td colspan="4"><sub>8 of the 16 concepts. Delivered at 526x498, the set's native size, and put on #ffffff with <code>edit_set</code> for this page. Shown here from <code>export_set</code> at base size 128.</sub></td>
-  </tr>
-</table>
-
-<br>
-
-### `generate_logo_variations` · 1 credit
-
-A set of one logo shown many ways, the logo recognizable in every image: restyled, in materials and finishes, in seasonal versions, or a mascot mark doing different things. You show the logo in 1 to 3 reference images (`logo`), add a brief if something applies to every image (`brief`: a name, initials or a tagline to letter in, must-haves, things to avoid), and either list the variations (`variations`, up to 16: a style, a material, a finish, or what the mark is doing) or leave them out, and the model invents 16 from the logo. With a list, the logo keeps its shape unless the brief or a variation says otherwise; without one, the model varies its design too, keeping the logo's pictured elements and words. The background, size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. Logo variations have no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free).
-
-<table>
-  <tr>
-    <th colspan="4" align="left">Your agent asks for</th>
-  </tr>
-  <tr>
-    <td colspan="4"><samp><b>logo</b></samp><br><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_04_cactus_and_agave_on_a_wooden_sign.png" alt="cactus and agave on a wooden sign" width="128"><br>a concept from a Cactus Corner concept set, filled from that set with <code>create_reference</code><br><br><samp><b>brief</b></samp><br>optional; left out here<br><br><samp><b>variations</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>#ffffff</td>
-  </tr>
-  <tr>
-    <th colspan="4" align="left">Your agent receives</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_04_logo_on_a_terracotta_pot.png" alt="logo on a terracotta pot" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_06_logo_on_a_heart-shaped_wooden_plaque.png" alt="logo on a heart-shaped wooden plaque" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_07_logo_on_an_arched_sunset_landscape_badge.png" alt="logo on an arched sunset landscape badge" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_08_logo_on_a_cactus-shaped_wooden_sign.png" alt="logo on a cactus-shaped wooden sign" width="186"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_09_logo_on_a_white_ceramic_mug.png" alt="logo on a white ceramic mug" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_11_logo_as_a_neon_sign.png" alt="logo as a neon sign" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_12_logo_on_a_galvanized_metal_bucket.png" alt="logo on a galvanized metal bucket" width="186"></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-logos/variation_15_logo_on_an_ornate_hanging_metal_sign.png" alt="logo on an ornate hanging metal sign" width="186"></td>
-  </tr>
-  <tr>
-    <td colspan="4"><sub>8 of the 16 variations. Delivered at 551x545, the set's native size. Shown here from <code>export_set</code> at base size 128.</sub></td>
   </tr>
 </table>
 
