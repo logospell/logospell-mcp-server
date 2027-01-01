@@ -69,14 +69,14 @@ Gemini CLI asks for your API key when it installs the extension.
 
 ### `generate_logo_variations` · 1 credit
 
-A set of one logo shown many ways, the logo recognizable in every image: restyled, in materials and finishes, in seasonal versions, or a mascot mark doing different things. You show the logo in 1 to 3 reference images (`logo`), add a brief if something applies to every image (`brief`: a name, initials or a tagline to letter in, must-haves, things to avoid), and either list the variations (`variations`, up to 16: a style, a material, a finish, or what the mark is doing) or leave them out, and the model invents 16 from the logo. With a list, the logo keeps its shape unless the brief or a variation says otherwise; without one, the model varies its design too, keeping the logo's pictured elements and words. The background, size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. Logo variations have no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free).
+A set of one logo shown many ways, the logo recognizable in every image: restyled, in materials and finishes, in seasonal versions, or a mascot mark doing different things. You show the logo in 1 to 3 reference images (`logo`), and can add a brief that applies to every image (`brief`: must-haves, things to avoid, a tagline to add). List the variations you want (`variations`, up to 16: a style, a material, a finish, or what the mark is doing), or leave the list out and Logospell writes and draws 16. Saying what the business does (`business`) and what it is called (`name`) helps Logospell write variations that suit it. The logo keeps its own lettering unless you give other words (`textToInclude`, up to 120 characters), which then replace it in every image; an empty string removes the lettering. The logo keeps its shape unless the brief or a variation says otherwise. The background, size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. A finished set can be grown with [`extend_logo_variations`](#extend_logo_variations--1-credit), delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free).
 
 <table>
   <tr>
     <th colspan="4" align="left">Your agent asks for</th>
   </tr>
   <tr>
-    <td colspan="4"><samp><b>logo</b></samp><br><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_04_cactus_and_agave_on_a_wooden_sign.png" alt="cactus and agave on a wooden sign" width="128"><br>a concept from a Cactus Corner concept set, filled from that set with <code>create_reference</code><br><br><samp><b>brief</b></samp><br>optional; left out here<br><br><samp><b>variations</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>#ffffff</td>
+    <td colspan="4"><samp><b>logo</b></samp><br><img src="https://raw.githubusercontent.com/logospell/logospell-mcp-server/main/examples/cactus-corner-concepts/concept_04_cactus_and_agave_on_a_wooden_sign.png" alt="cactus and agave on a wooden sign" width="128"><br>a concept from a Cactus Corner concept set, filled from that set with <code>create_reference</code><br><br><samp><b>brief</b></samp><br>optional; left out here<br><br><samp><b>variations</b></samp><br>optional; left out here<br><br><samp><b>background</b></samp><br>#ffffff</td>
   </tr>
   <tr>
     <th colspan="4" align="left">Your agent receives</th>
@@ -102,14 +102,14 @@ A set of one logo shown many ways, the logo recognizable in every image: restyle
 
 ### `generate_concept_set` · 1 credit
 
-A set of different logo concepts for one business, each its own idea in its own style, for exploring before choosing. You say what the business does (`business`, the only one of the four that is required), and can add what every design should follow (`designNotes`: a mood, must-haves, things to avoid; for mascots or app icons rather than logos, say so here) and the words that appear in every concept, spelled exactly as given (`textToInclude`: a name or a tagline, up to 80 characters, each piece on its own line; left out, concepts have no text unless the design notes or a listed concept ask for it). Then either list the concepts (`concepts`, up to 16, each its own idea in a named style) or leave them out, and the model invents 16, each file and caption numbered and named from what it shows. Give each parameter only what it asks for: a name or tagline goes in `textToInclude`, and how the designs should look goes in `designNotes`, not in `business`. A parameter holding only what belongs in another is refused before anything is generated or charged. The background (a color or transparent), size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. A concept set has no extend tool: call it again for more. A finished set can be delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free), and one chosen concept shown many ways with [`generate_logo_variations`](#generate_logo_variations--1-credit).
+A set of different logo concepts for one business, each its own idea in its own style, for exploring before choosing. Say what the business does (`business`, the only required parameter). You can add its name (`name`), which helps shape the ideas but appears in the images only if you also put it in `textToInclude`. `designNotes` is what every design should follow: a mood, must-haves, things to avoid, or that you want mascots or app icons rather than logos. List the concepts you want (`concepts`, up to 16, each its own idea in a named style), or leave the list out and Logospell writes and draws 16. `textToInclude` is the words that appear in every concept, spelled exactly as given: a name or a tagline, each on its own line, up to 80 characters in all. Without it, the only concepts with text are those whose entry in `concepts` asks for some. A parameter holding only what belongs in another is refused before anything is generated or charged. The background (a color or transparent), size, sizing, margin, format, quality and file size limit controls are `generate_image_set`'s. A finished set can be grown with [`extend_concept_set`](#extend_concept_set--1-credit), delivered again with [`edit_set`](#edit_set--free) or exported with [`export_set`](#export_set--free), and one chosen concept shown many ways with [`generate_logo_variations`](#generate_logo_variations--1-credit).
 
 <table>
   <tr>
     <th colspan="4" align="left">Your agent asks for</th>
   </tr>
   <tr>
-    <td colspan="4"><samp><b>business</b></samp><br>A family-run bicycle repair shop that also rents bikes by the day<br><br><samp><b>designNotes</b></samp><br>Friendly and handmade, nothing sporty or aggressive<br><br><samp><b>textToInclude</b></samp><br>Spoke &amp; Saddle<br><br><samp><b>concepts</b></samp><br>optional; left out here, so the model invented 16<br><br><samp><b>background</b></samp><br>transparent</td>
+    <td colspan="4"><samp><b>business</b></samp><br>A family-run bicycle repair shop that also rents bikes by the day<br><br><samp><b>designNotes</b></samp><br>Friendly and handmade, nothing sporty or aggressive<br><br><samp><b>textToInclude</b></samp><br>Spoke &amp; Saddle<br><br><samp><b>concepts</b></samp><br>optional; left out here<br><br><samp><b>background</b></samp><br>transparent</td>
   </tr>
   <tr>
     <th colspan="4" align="left">Your agent receives</th>
@@ -310,6 +310,18 @@ A set of composed illustrations in one style, such as scenes, hero images, banne
 <br>
 
 ## Grow a set
+
+### `extend_logo_variations` · 1 credit
+
+Add more variations to a set made with `generate_logo_variations`. Give the id of any batch in the set, and Logospell writes up to 16 new variations that avoid every one the set has used, and draws them from the same logo images. You can list the variations yourself (`variations`), and change the brief or the lettering for the new batch (`brief`, `textToInclude`). Everything else comes from the batch you name. A batch fixed at a width or height above 512 takes fewer per call, since the new batch takes that size: up to 9 at 600 or less, up to 4 at 1024 or less, and 1 above that. The new batch joins the set, and the whole set's download window restarts.
+
+<br>
+
+### `extend_concept_set` · 1 credit
+
+Add more concepts to a set made with `generate_concept_set`. Give the id of any batch in the set, and Logospell writes up to 16 new ideas that avoid every one the set has used, and draws them. You can list the concepts yourself (`concepts`), and change the design notes or the text for the new batch (`designNotes`, `textToInclude`). Everything else comes from the batch you name. A batch fixed at a width or height above 512 takes fewer per call, since the new batch takes that size: up to 9 at 600 or less, up to 4 at 1024 or less, and 1 above that. The new batch joins the set, and the whole set's download window restarts.
+
+<br>
 
 ### `extend_image_set` · 1 credit
 
